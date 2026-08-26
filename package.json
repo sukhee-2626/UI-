@@ -1,0 +1,41 @@
+{
+  "name": "UI- Platform",
+  "version": "1.0.0",
+  "description": "Professional UI/UX Analysis & Component Cloning Platform",
+  "homepage": "https://sukhee-2626.github.io/UI-/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sukhee-2626/UI-.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Sukhee Sakthivel",
+    "url": "https://github.com/sukhee-2626"
+  },
+  "bugs": {
+    "url": "https://github.com/sukhee-2626/UI-/issues"
+  },
+  "keywords": [
+    "ui",
+    "ux",
+    "analysis",
+    "design",
+    "component",
+    "cloning",
+    "accessibility",
+    "performance"
+  ],
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "generate": "python vercel_landing_page_builder.py",
+    "analyze": "python ui_ux_analyzer.py",
+    "analytics": "python professional_ux_analytics.py",
+    "clone": "python ui_cloner.py",
+    "agent": "python chrome_agent_ui_analyzer.py",
+    "test": "echo 'Run individual Python files for testing'"
+  },
+  "engines": {
+    "python": ">=3.8"
+  }
+}
