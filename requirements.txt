@@ -1,0 +1,24 @@
+# requirements.txt
+
+# Core dependencies
+python-dateutil==2.8.2
+
+# Optional: For API server (if you want to create Flask/FastAPI endpoints)
+# flask==2.3.0
+# fastapi==0.104.0
+# uvicorn==0.24.0
+
+# Optional: For enhanced JSON processing
+# marshmallow==3.20.0
+
+# Optional: For database support
+# sqlalchemy==2.0.0
+
+# Optional: For async support
+# aiohttp==3.9.0
+
+# Development dependencies (optional)
+# pytest==7.4.0
+# black==23.10.0
+# flake8==6.1.0
+# mypy==1.6.0
